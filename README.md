@@ -1,6 +1,6 @@
 # Convert GIF to Sprite Sequence
 
-[![Python syntax check](https://github.com/CptZee/GifToSpriteSequence/actions/workflows/portfolio-quality.yml/badge.svg?branch=main)](https://github.com/CptZee/GifToSpriteSequence/actions/workflows/portfolio-quality.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+[![Python syntax check](https://github.com/CptZee/GifToSpriteSequence/actions/workflows/portfolio-quality.yml/badge.svg?branch=main)](https://github.com/CptZee/GifToSpriteSequence/actions/workflows/portfolio-quality.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Runtime Python](https://img.shields.io/badge/Runtime-Python-3776ab)](ConvertGIFtoSprite.py) [![Imaging Pillow](https://img.shields.io/badge/Imaging-Pillow-007ec6)](ConvertGIFtoSprite.py)
 
 ## Description
 A Python-based tool that allows you to convert animated GIFs into sprite sequences.
